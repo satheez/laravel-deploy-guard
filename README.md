@@ -13,6 +13,8 @@
 
 A Laravel package that checks your application for deployment risks before production release.
 
+Website: https://satheez.dev/projects/laravel-deploy-guard/
+
 `laravel-deploy-guard` provides a CLI-first readiness command for local checks, staging validation, and CI/CD pipelines. It inspects common Laravel deployment risks and reports clear pass, warning, fail, or skipped results.
 
 It does not deploy your application, run migrations, change environment files, or inspect server infrastructure.
