@@ -2,6 +2,7 @@
     "name": "satheez/laravel-deploy-guard",
     "description": "A Laravel package that checks your application for deployment risks before production release.",
     "type": "library",
+    "homepage": "https://satheez.dev/projects/laravel-deploy-guard/",
     "license": "MIT",
     "require": {
         "php": "^8.2",
